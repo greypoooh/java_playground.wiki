@@ -6,8 +6,11 @@
 
 - 소스
 
-`
+```
+#! /usr/bin/env python
+#! hello.py
+
 import datetime
 
-print("")
-`
+print("hello world")
+```
